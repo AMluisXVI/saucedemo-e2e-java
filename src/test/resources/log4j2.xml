@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    <Properties>
+        <!-- %X{browser} comes from ThreadContext, so parallel Chrome/Firefox lines are easy to tell apart -->
+        <Property name="pattern">%d{HH:mm:ss.SSS} %-5level [%X{browser}] %c{1} - %msg%n</Property>
+    </Properties>
+    <Appenders>
+        <Console name="Console">
+            <PatternLayout pattern="${pattern}"/>
+        </Console>
+        <File name="File" fileName="target/logs/test-run.log" append="false">
+            <PatternLayout pattern="${pattern}"/>
+        </File>
+    </Appenders>
+    <Loggers>
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="File"/>
+        </Root>
+    </Loggers>
+</Configuration>

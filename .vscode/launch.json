@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Chrome and Firefox (testng.xml)",
+      "type": "java",
+      "request": "launch",
+      "mainClass": "org.testng.TestNG",
+      "projectName": "saucedemo-e2e",
+      "classPaths": ["$Test"],
+      "cwd": "${workspaceFolder}",
+      "args": "testng.xml -d target/test-output"
+    },
+    {
+      "name": "Chrome only",
+      "type": "java",
+      "request": "launch",
+      "mainClass": "org.testng.TestNG",
+      "projectName": "saucedemo-e2e",
+      "classPaths": ["$Test"],
+      "cwd": "${workspaceFolder}",
+      "args": "-testclass com.epam.saucedemo.runners.CucumberTestRunner -d target/test-output",
+      "vmArgs": "-Dbrowser=chrome"
+    },
+    {
+      "name": "Firefox only",
+      "type": "java",
+      "request": "launch",
+      "mainClass": "org.testng.TestNG",
+      "projectName": "saucedemo-e2e",
+      "classPaths": ["$Test"],
+      "cwd": "${workspaceFolder}",
+      "args": "-testclass com.epam.saucedemo.runners.CucumberTestRunner -d target/test-output",
+      "vmArgs": "-Dbrowser=firefox"
+    }
+  ]
+}

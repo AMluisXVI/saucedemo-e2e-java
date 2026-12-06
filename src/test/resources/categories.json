@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Assertion failures (application behaves differently than expected)",
+    "matchedStatuses": ["failed"],
+    "traceRegex": "(?s).*AssertionError.*"
+  },
+  {
+    "name": "Element not found or not visible in time",
+    "matchedStatuses": ["broken"],
+    "traceRegex": "(?s).*(TimeoutException|NoSuchElementException|StaleElementReferenceException).*",
+    "messageRegex": "(?s)(?!.*(Navigation timed out|Timed out receiving message from renderer)).*"
+  },
+  {
+    "name": "Browser or driver could not start",
+    "matchedStatuses": ["broken"],
+    "traceRegex": "(?s).*SessionNotCreatedException.*"
+  },
+  {
+    "name": "Login or checkout form rejected",
+    "matchedStatuses": ["broken"],
+    "messageRegex": "(?s)(Login|Checkout form) rejected.*"
+  },
+  {
+    "name": "Site unreachable or too slow to load",
+    "matchedStatuses": ["broken"],
+    "messageRegex": "(?s).*(net::ERR_|about:neterror|Navigation timed out|Timed out receiving message from renderer).*"
+  }
+]

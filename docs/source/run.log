@@ -1,0 +1,14 @@
+21:55:41.855 INFO  [CHROME] DriverManager - Starting CHROME (headless=true)
+21:55:41.855 INFO  [FIREFOX] DriverManager - Starting FIREFOX (headless=true)
+21:55:43.060 INFO  [CHROME] Hooks - === Scenario started: Checkout with one product - Sauce Labs Backpack ===
+21:55:43.157 INFO  [CHROME] LoginPage - Opening https://www.saucedemo.com/
+21:55:43.688 INFO  [CHROME] LoginPage - Logging in as 'standard_user'
+21:55:44.334 INFO  [CHROME] InventoryPage - Adding 'Sauce Labs Backpack' (29.99) to the cart
+21:55:44.482 INFO  [CHROME] InventoryPage - Opening the cart
+21:55:44.662 INFO  [CHROME] CartPage - Proceeding to checkout
+21:55:44.781 INFO  [CHROME] CheckoutInformationPage - Filling checkout information: John Doe, 12345
+21:55:45.802 INFO  [CHROME] CheckoutOverviewPage - Finishing the checkout
+21:55:45.826 INFO  [FIREFOX] Hooks - === Scenario started: Checkout with one product - Sauce Labs Backpack ===
+21:55:45.839 INFO  [FIREFOX] LoginPage - Opening https://www.saucedemo.com/
+21:55:46.221 INFO  [CHROME] DriverManager - Closing CHROME
+21:55:46.322 INFO  [CHROME] Hooks - === Scenario finished: Checkout with one product - Sauce Labs Backpack -> PASSED ===
