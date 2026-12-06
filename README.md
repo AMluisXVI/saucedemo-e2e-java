@@ -8,7 +8,7 @@
 
 End-to-end UI tests for [saucedemo.com](https://www.saucedemo.com/) that cover the whole flow from login to a finished order. The suite is written in Java with Selenium WebDriver, Cucumber (BDD) and TestNG, and runs on **Chrome and Firefox in parallel**.
 
-**Highlights:** 4 Gherkin scenarios × 2 browsers = 8 runs · Page Object Model + Factory + per-thread driver · CSS and XPath locators · price checks (item total and tax) · Allure report with failure categories and screenshots · Log4j2 logs per browser · [technical documentation (PDF, Spanish)](docs/Documentacion-SauceDemo-E2E.pdf).
+**Highlights:** 4 Gherkin scenarios × 2 browsers = 8 runs · Page Object Model + Factory + per-thread driver · CSS and XPath locators · price checks (item total and tax) · Allure report with failure categories and screenshots · Log4j2 logs per browser.
 
 > There is also a **minimal version** of the same task, with only Selenium, TestNG and Allure: [saucedemo-e2e-java-minimal](https://github.com/AMluisXVI/saucedemo-e2e-java-minimal).
 
@@ -49,7 +49,6 @@ Each `Examples` row runs on both browsers: 4 scenarios × 2 browsers = 8 runs, a
 ├── pom.xml
 ├── testng.xml                       # one <test> per browser, parallel="tests"
 ├── .vscode/launch.json              # run entries for VS Code and Cursor
-├── docs/                            # technical documentation (PDF, Spanish) and its source
 └── src/test
     ├── java/com/epam/saucedemo
     │   ├── config/Config.java       # config.properties + -D overrides
@@ -107,7 +106,7 @@ The *Suites* tab groups runs by browser (CHROME / FIREFOX). Each test shows its 
 
 | Overview | Test detail |
 |---|---|
-| ![Allure overview](docs/source/img/overview.png) | ![Allure test detail](docs/source/img/test.png) |
+| ![Allure overview](.github/readme/overview.png) | ![Allure test detail](.github/readme/test.png) |
 
 The *Categories* tab sorts failures by cause, using `src/test/resources/categories.json`:
 
@@ -120,12 +119,6 @@ The *Categories* tab sorts failures by cause, using `src/test/resources/categori
 | Site unreachable or too slow to load | the browser could not open the site, or it did not load in 30 s even after one retry |
 
 The tab only lists failed or broken tests, so when every test passes it is empty.
-
-<a id="documentation"></a>
-<img src=".github/readme/s06.svg" width="100%" alt="Documentation"/>
-
-
-[`docs/Documentacion-SauceDemo-E2E.pdf`](docs/Documentacion-SauceDemo-E2E.pdf) explains the task, the design decisions, how to run the suite and how to read the report (in Spanish). Its source is in `docs/source/`.
 
 <br>
 
