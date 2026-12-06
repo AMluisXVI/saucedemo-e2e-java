@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Each <test> runs every Cucumber scenario on one browser; parallel="tests" runs both browsers at the same time. -->
+<suite name="SauceDemo E2E" parallel="tests" thread-count="2">
+    <!-- Same runner class in both blocks: only suiteBrowser changes, and CucumberTestRunner reads it -->
+    <test name="Chrome">
+        <parameter name="suiteBrowser" value="chrome"/>
+        <classes>
+            <class name="com.epam.saucedemo.runners.CucumberTestRunner"/>
+        </classes>
+    </test>
+    <test name="Firefox">
+        <parameter name="suiteBrowser" value="firefox"/>
+        <classes>
+            <class name="com.epam.saucedemo.runners.CucumberTestRunner"/>
+        </classes>
+    </test>
+</suite>
