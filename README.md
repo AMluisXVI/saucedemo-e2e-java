@@ -2,6 +2,8 @@
 
 End-to-end UI tests for <https://www.saucedemo.com/> covering the full flow from login to checkout. They run on **Chrome and Firefox in parallel**.
 
+> A minimal version of the same project, with only Selenium, TestNG and Allure: <https://github.com/AMluisXVI/saucedemo-e2e-java-minimal>
+
 | Area | Choice |
 |---|---|
 | Language | Java 17+ |
